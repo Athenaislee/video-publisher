@@ -1,0 +1,9 @@
+client_secrets.json
+youtube_token.json
+bili_cookies.json
+config.local.yaml
+*.pkl
+*.pickle
+__pycache__/
+*.pyc
+.DS_Store

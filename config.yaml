@@ -1,0 +1,20 @@
+# Video Publisher Config
+# Copy this to config.local.yaml and fill in your credentials
+
+youtube:
+  # Download from Google Cloud Console → APIs & Services → Credentials
+  # Create OAuth 2.0 Client ID (Desktop App) and download as client_secrets.json
+  client_secrets_file: "client_secrets.json"
+  # Token is auto-saved after first OAuth login
+  token_file: "youtube_token.json"
+  # Default category: 22=People&Blogs, 24=Entertainment, 28=Science&Tech
+  default_category: "22"
+  default_privacy: "public"   # public / private / unlisted
+  default_language: "zh-CN"
+
+bilibili:
+  # Run: biliup login  → scans QR code → saves cookies to bili_cookies.json
+  cookies_file: "bili_cookies.json"
+  # Default tid: 21=日常, 17=单机游戏, 193=MV, 65=网络游戏, 124=社会时事
+  default_tid: 21
+  default_source: ""          # 来源，可留空
